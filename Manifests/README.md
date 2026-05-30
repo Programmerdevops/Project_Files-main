@@ -199,7 +199,7 @@ kubectl describe resourcequota -n <namespace>
 kubectl apply -f podantiaffinity.yaml
 kubectl get pods -o wide  # verify different nodes
 ```
-
+ 
 ---
 
 ### Health Checks

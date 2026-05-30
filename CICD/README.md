@@ -201,7 +201,7 @@ kubectl argo rollouts promote rollouts-traffic-management
 | `GCP_REPO` | `springbootdockerrepo` | Artifact Registry repo name |
 | `DOCKER_IMAGE` | `{location}-docker.pkg.dev/{project}/{repo}/{app}:{tag}` | Full image path |
 | `SCANNER_HOME` | Set by Jenkins tool config | SonarQube scanner home |
-
+ 
 ---
 
 ## Security Scanning Reports

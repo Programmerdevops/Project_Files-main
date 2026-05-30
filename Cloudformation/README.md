@@ -7,7 +7,7 @@ Production-ready AWS infrastructure templates covering VPC networking, ECS Farga
 ## Templates Overview
 
 | Template | Purpose | Key Services |
-|---|---|---|
+|---|---|---| 
 | `VPC` | Base networking layer | VPC, Subnets, NAT Gateway, VPC Endpoints |
 | `Prod_aws_infra` | Full production environment | ECS Fargate, RDS Multi-AZ, ALB, IAM |
 | `RDS_Aurora_Postgresql` | Managed Aurora database | Aurora PostgreSQL, KMS, Secrets Manager |
