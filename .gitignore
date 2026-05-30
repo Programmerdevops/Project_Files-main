@@ -1,0 +1,70 @@
+# Secrets and credentials — NEVER commit these
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+.env
+.env.*
+credentials.json
+gcp-key.json
+service-account*.json
+kubeconfig
+*.kubeconfig
+kube-config
+
+# AWS
+.aws/
+aws-credentials
+
+# Terraform (if added later)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Jenkins build artifacts
+trivy-fs-report.html
+trivy-image-report.html
+target/
+*.jar
+*.war
+*.class
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Node (if added later)
+node_modules/
+npm-debug.log*
+
+# Compiled Python (if added later)
+__pycache__/
+*.pyc
+*.pyo
+
+# Helm chart build artifacts (if added later)
+charts/*.tgz
